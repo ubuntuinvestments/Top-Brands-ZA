@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Top Brands ZA | Brand Marketing Agency</title>
+<meta name="description" content="Top Brands ZA is a brand marketing agency offering brand and buyer persona consulting, brand strategy marketing and marketing campaigns for your business.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#050a22;--deep:#0a1438;--royal:#1d4ed8;--sky:#4aa3ff;--sun:#f5e60a;--amber:#f08a1c;--ink:#dbe4ff;
+--display:'Bricolage Grotesque',Arial,sans-serif;--body:'Figtree',Arial,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);line-height:1.6;font-size:1.05rem;background:var(--navy);overflow-x:hidden;
+background-image:radial-gradient(60rem 40rem at 85% 5%,rgba(245,230,10,.16),transparent 60%),radial-gradient(55rem 45rem at 5% 40%,rgba(29,78,216,.35),transparent 60%),radial-gradient(50rem 40rem at 90% 85%,rgba(74,163,255,.18),transparent 60%)}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{width:min(1120px,92%);margin-inline:auto}
+
+header{position:sticky;top:0;z-index:20;background:rgba(5,10,34,.75);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;flex-wrap:wrap}
+.brand{font-family:var(--display);font-weight:800;font-size:1.4rem;color:#fff;text-decoration:none;text-shadow:0 2px 0 #000}
+.brand span{color:var(--sun)}
+nav ul{list-style:none;padding:0;display:flex;gap:1.4rem}
+nav ul a{text-decoration:none;font-weight:600;color:var(--ink)}
+nav ul a:hover{color:var(--sun)}
+
+/* 3D keys (buttons) */
+.key{display:inline-block;padding:.9rem 1.7rem;border-radius:14px;font-weight:600;text-decoration:none;position:relative;transform:translateY(0);transition:transform .12s,box-shadow .12s}
+.key-sun{background:linear-gradient(180deg,#fff36a,var(--sun) 45%,#d9c800);color:var(--navy);box-shadow:0 6px 0 #9c8f00,0 14px 24px rgba(0,0,0,.55),inset 0 2px 0 rgba(255,255,255,.7)}
+.key-glass{background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,.05));color:#fff;box-shadow:0 6px 0 rgba(0,0,0,.5),0 14px 24px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.25)}
+.key:hover{transform:translateY(-2px)}
+.key:active{transform:translateY(5px);box-shadow:0 1px 0 #9c8f00,0 4px 8px rgba(0,0,0,.5)}
+
+/* hero scene */
+.hero{padding:4.5rem 0 5rem;perspective:1400px}
+.scene{transform-style:preserve-3d;transform:rotateX(var(--py,0deg)) rotateY(var(--px,0deg));transition:transform .15s ease-out}
+.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(2.8rem,9vw,6.4rem);line-height:.98;letter-spacing:-.02em;max-width:11ch;color:var(--sun);transform:translateZ(80px);
+text-shadow:1px 1px 0 #d4c500,2px 2px 0 #c2b400,3px 3px 0 #b0a300,4px 4px 0 #9e9100,5px 5px 0 #8c8000,6px 6px 0 #7a6f00,7px 7px 0 #685e00,10px 18px 22px rgba(0,0,0,.65)}
+.hero p{max-width:46ch;margin:1.6rem 0 2.2rem;font-size:1.2rem;transform:translateZ(40px)}
+.actions{display:flex;gap:1.2rem;flex-wrap:wrap;margin-bottom:3.5rem;transform:translateZ(60px)}
+.panel{position:relative;aspect-ratio:2.2/1;min-height:220px;border-radius:22px;overflow:hidden;transform:translateZ(0) rotateX(4deg);
+box-shadow:0 2px 0 rgba(255,255,255,.35) inset,0 40px 80px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.12),0 0 90px rgba(245,230,10,.18)}
+.panel img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;transform:scale(1.08) translate(var(--ix,0),var(--iy,0));transition:transform .2s ease-out}
+.panel::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.28),transparent 35%,transparent 70%,rgba(0,0,0,.35));pointer-events:none}
+
+/* sections */
+section{padding:5rem 0}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(1.9rem,4.5vw,3rem);line-height:1.1;letter-spacing:-.01em;margin-bottom:1rem;color:#fff;text-shadow:0 3px 0 rgba(0,0,0,.6),0 10px 20px rgba(0,0,0,.5)}
+.lead{max-width:56ch;margin-bottom:2.8rem}
+.stage{perspective:1200px}
+
+/* tilt slabs */
+.tilt{transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .15s ease-out;position:relative}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.slab{padding:2.2rem 2rem;border-radius:20px;background:linear-gradient(160deg,#17235a,#0a1235 70%);border:1px solid rgba(255,255,255,.14);
+box-shadow:0 1px 0 rgba(255,255,255,.35) inset,6px 6px 0 #04081d,12px 14px 0 #03061a,0 40px 60px rgba(0,0,0,.6);overflow:hidden}
+.slab::before{content:"";position:absolute;inset:0;background:radial-gradient(18rem 14rem at var(--mx,30%) var(--my,10%),rgba(255,255,255,.22),transparent 60%);pointer-events:none}
+.slab::after{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;background:var(--royal)}
+.slab:nth-child(2)::after{background:var(--amber)}
+.slab:nth-child(3)::after{background:var(--sun)}
+.slab h3{font-family:var(--display);font-size:1.45rem;line-height:1.2;margin-bottom:.7rem;color:#fff;transform:translateZ(40px)}
+.slab p{transform:translateZ(20px)}
+
+.social .grid,.about .grid{display:grid;gap:3.5rem;align-items:center}
+.social .grid{grid-template-columns:1fr 1.1fr}
+.frame{border-radius:20px;overflow:hidden;box-shadow:0 1px 0 rgba(255,255,255,.4) inset,0 0 0 1px rgba(255,255,255,.15),0 50px 70px rgba(0,0,0,.65)}
+.frame img{width:100%}
+.channels{display:flex;gap:.7rem;flex-wrap:wrap;list-style:none;padding:0;margin-top:1.4rem}
+.channels li{padding:.45rem 1.1rem;border-radius:999px;font-weight:600;font-size:.95rem;background:linear-gradient(180deg,#27388a,#101a4a);box-shadow:0 4px 0 #04081d,0 10px 16px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.3);color:#fff}
+
+.about .grid{grid-template-columns:430px 1fr}
+.about .frame{border-radius:28px;aspect-ratio:1}
+.about .frame img{height:100%;object-fit:cover}
+.about p{max-width:52ch;margin-bottom:1rem}
+.motto{font-family:var(--display);font-size:1.7rem;color:var(--sun);text-shadow:0 3px 0 #6d6400,0 10px 18px rgba(0,0,0,.6)}
+
+.contact{text-align:center}
+.contact .lead{margin-inline:auto}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem;max-width:960px;margin:0 auto}
+.card{display:block;padding:2rem 1rem;border-radius:18px;text-decoration:none;background:linear-gradient(160deg,#1b2a6e,#0a1235);border:1px solid rgba(255,255,255,.16);box-shadow:0 1px 0 rgba(255,255,255,.35) inset,5px 5px 0 #04081d,0 30px 50px rgba(0,0,0,.6);overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(14rem 10rem at var(--mx,50%) var(--my,0%),rgba(245,230,10,.28),transparent 60%);pointer-events:none}
+.card b{display:block;font-family:var(--display);font-size:1.3rem;color:var(--sun);transform:translateZ(30px)}
+.card span{word-break:break-word;color:#fff;transform:translateZ(20px);display:block}
+
+footer{padding:2.2rem 0;text-align:center;color:#8f9cd0;font-size:.95rem;border-top:1px solid rgba(255,255,255,.08)}
+
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(max-width:860px){
+.services,.cards,.social .grid,.about .grid{grid-template-columns:1fr}
+.about .grid{gap:2rem}section{padding:3.5rem 0}nav ul{gap:1rem}
+.hero h1{text-shadow:1px 1px 0 #b0a300,3px 3px 0 #8c8000,5px 6px 0 #685e00,6px 12px 16px rgba(0,0,0,.6)}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="#top">TOP <span>BRANDS</span> ZA</a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div class="scene" id="scene">
+        <h1>We care about your Brand!</h1>
+        <p>Top Brands ZA is a brand marketing agency. We help your business understand its buyers, sharpen its brand and reach them with campaigns that work.</p>
+        <div class="actions">
+          <a class="key key-sun" href="https://wa.me/27716400765">WhatsApp Johan</a>
+          <a class="key key-glass" href="#services">See our services</a>
+        </div>
+        <div class="panel" id="panel"><img src="images/parrot.webp" alt="A blue and yellow macaw in flight through clouds of blue and yellow powder"></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>What we do for your business</h2>
+      <p class="lead">Three services, one goal: a brand your customers recognise and remember.</p>
+      <div class="services stage">
+        <article class="slab tilt">
+          <h3>Business Brand &amp; Buyer Persona Consultant</h3>
+          <p>We work out who your ideal buyers are and how your brand should speak to them.</p>
+        </article>
+        <article class="slab tilt">
+          <h3>Brand Strategy Marketing</h3>
+          <p>A clear plan for how your brand looks, sounds and shows up everywhere your customers are.</p>
+        </article>
+        <article class="slab tilt">
+          <h3>Marketing Campaigns for your Business</h3>
+          <p>Campaigns built around your goals and your buyers, from first idea to launch.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="social" aria-labelledby="social-h">
+    <div class="wrap grid stage">
+      <div>
+        <h2 id="social-h">Marketing agency, social media ready</h2>
+        <p>Your customers are scrolling. We build marketing that meets them on the platforms they already use.</p>
+        <ul class="channels">
+          <li>Facebook</li><li>WhatsApp</li><li>Instagram</li><li>LinkedIn</li>
+        </ul>
+      </div>
+      <div class="frame tilt"><img src="images/agency-banner.webp" alt="Top Brands ZA marketing agency banner with the macaw logo and social media icons" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap grid stage">
+      <div class="frame tilt"><img src="images/johan.webp" alt="Johan Herselman of Top Brands ZA wearing the company shirt, beside the Top Brands Marketing Service logo" loading="lazy"></div>
+      <div>
+        <h2>Meet Johan Herselman</h2>
+        <p>Johan leads Top Brands ZA. He works directly with business owners on their brand, their buyers and their marketing campaigns.</p>
+        <p>Every project starts with a conversation about your business and who you want to reach.</p>
+        <p class="motto">We care about your Brand!</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Talk to Top Brands ZA</h2>
+      <p class="lead">Tell Johan about your business and what you want to achieve.</p>
+      <div class="cards stage">
+        <a class="card tilt" href="tel:+27716400765"><b>Call</b><span>071 640 0765</span></a>
+        <a class="card tilt" href="https://wa.me/27716400765"><b>WhatsApp</b><span>071 640 0765</span></a>
+        <a class="card tilt" href="mailto:info@topbrandsza.com"><b>Email</b><span>info@topbrandsza.com</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">&copy; <span id="yr">2026</span> Top Brands ZA. Marketing Service.</div></footer>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+var fine=window.matchMedia('(pointer:fine)').matches&&!window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(fine){
+  document.querySelectorAll('.tilt').forEach(function(el){
+    el.addEventListener('pointermove',function(e){
+      var r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+      el.style.setProperty('--ry',((x-.5)*14)+'deg');
+      el.style.setProperty('--rx',((.5-y)*14)+'deg');
+      el.style.setProperty('--mx',(x*100)+'%');
+      el.style.setProperty('--my',(y*100)+'%');
+    });
+    el.addEventListener('pointerleave',function(){
+      el.style.setProperty('--rx','0deg');el.style.setProperty('--ry','0deg');
+    });
+  });
+  var scene=document.getElementById('scene'),panel=document.getElementById('panel');
+  document.querySelector('.hero').addEventListener('pointermove',function(e){
+    var x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;
+    scene.style.setProperty('--px',(x*6)+'deg');
+    scene.style.setProperty('--py',(-y*4)+'deg');
+    panel.style.setProperty('--ix',(-x*24)+'px');
+    panel.style.setProperty('--iy',(-y*12)+'px');
+  });
+}
+</script>
+</body>
+</html>
